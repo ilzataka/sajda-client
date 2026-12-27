@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sajda_client",
+  "version": "${version}",
+  "name": "Sajda Client",
+  "description": "Modern dark visual HUD and client-side quality-of-life tools.",
+  "authors": ["Sajda"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.sajda.client.SajdaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
